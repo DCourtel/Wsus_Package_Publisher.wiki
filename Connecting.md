@@ -8,7 +8,9 @@ Once your Wsus Server(s) are registred into WPP, select the Server you want to c
 
 ![Computer Group](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/Connecting_ComputerGroup.png)
 * **MetaGroup** : This is a feature of WPP. MetaGroup allow you to link more than one computer groups into a virtual group. Therefore, you can approve an update into multiple computer group at once.
-* **Updates** : This node is map to the "Updates" node on the Wsus Server. Below it, you will find all updates organized by publisher.
+* **Updates** : This node is map to the "Updates" node on the Wsus Server. Below it, you will find all updates organized by publisher. Updates are organised by Publishers (Adobe System, Oracle, Symantec…) then by Products (Adobe Flash Player, Adobe Reader, Java, Symantec Endpoint Protection…). Selec a product to display a view of all published updates for this product.
+
+![Updates](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/Connecting_Updates.png)
 
 
 [Publishing an EXE file](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnExe)
