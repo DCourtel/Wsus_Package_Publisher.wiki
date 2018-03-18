@@ -6,3 +6,4 @@
 * [Publishing an MSI](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnMsi)
 * [Approving an Update](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/ApprovingAnUpdate)
 * [Custom Updates](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/CustomUpdates)
+* [Custom Actions](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/CustomActions)
