@@ -19,3 +19,5 @@ Go to "Tools" -> "Settings…" (or press **CTRL + S**) to open the settings wind
 
 ![Settings Window](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/Settings_Servers_Tab.png)
 
+[Connecting to Wsus](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/Connecting)
+
