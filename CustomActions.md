@@ -44,8 +44,7 @@ In the upper textbox put the name of the product you want to uninstall. You can 
 In the lower textbox put the MSI name that match the pattern in the upper textbox but you don't want to be uninstalled.
 You have an option to kill the process if it take more than 'x' minutes.
 
-![InstallMsi]
-(https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/CustomActions/CustomActions_InstallMsiByName_icon.png)**Intall Msi File**   
+![InstallMsi](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/CustomActions/CustomActions_InstallMsiByName_icon.png) **Intall Msi File**   
 
 ![InstallMsi](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/CustomActions/CustomActions_InstallMsiByName.png)   
 
