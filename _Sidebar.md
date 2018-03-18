@@ -4,5 +4,4 @@
 * [Creating the certificate](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/CreatingCertificate)
 * [Publishing an EXE](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnExe)
 * [Publishing an MSI](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnMsi)
-* [Publishing an MSP](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnMsp)
 * [Approving an Update](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/ApprovingAnUpdate)
