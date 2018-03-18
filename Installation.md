@@ -7,4 +7,4 @@ _Prerequisites_:
 * Credential used to run WPP must be part of the "Wsus Administrators" group of the Wsus Server
 
 _Download_:
-Get the latest release on GitHub : 
+Get the latest release on GitHub : [Download](https://github.com/DCourtel/Wsus_Package_Publisher/releases)
