@@ -31,6 +31,7 @@ You can distribute the Certificate by GPO :
 The Certificate used to sign package must be put in the "Trusted Publishers".
 The Certificate of the issuer (the same than above if you are using a self-signed certificate), must be put in the "Trusted Roots Certification Authorities".   
 
+![Distribute Cert by Gpo](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/CreateCertificate_Gpo.png)
 
 
 [Publishing an EXE File](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnExe)   
