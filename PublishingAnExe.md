@@ -1,2 +1,2 @@
-### Publishing an EXE
+### Publishing an EXE file
 
