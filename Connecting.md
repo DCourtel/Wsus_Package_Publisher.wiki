@@ -7,3 +7,5 @@ Once your Wsus Server(s) are registred into WPP, select the Server you want to c
 * **Updates** : This node is map to the "Updates" node on the Wsus Server. Below it, you will find all updates organized by publisher.
 
 ![Treeview](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/Connecting_Treeview.png)
+
+[Publishing an EXE file](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnExe)
