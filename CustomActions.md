@@ -26,4 +26,23 @@ This group of actions allows you to :
 
 ![Uninstall Msi By Guid](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/CustomActions_UninstallMSIByGuid.png)   
 
+In the upper textbox put the MSI Guid(s) you want to uninstall (use ';' to separate multiple Guid). You can use joker characters :   
+* % to replace multiple characters
+* ? to replace one character   
 
+In the lower textbox put the MSI Guid(s) that match the pattern in the upper textbox but you don't want to be uninstalled.   
+You have an option to kill the process if it take more than 'x' minutes.
+
+**Uninstall Msi By Name**
+
+In the upper textbox put the name of the product you want to uninstall. You can use joker characters :   
+* % to replace multiple characters
+* ? to replace one character   
+
+In the lower textbox put the MSI name that match the pattern in the upper textbox but you don't want to be uninstalled.
+You have an option to kill the process if it take more than 'x' minutes.
+
+**Intall Msi File**
+
+In the upper textbox put the name of the MSI file. If the file is provided with the update as an additionnal file (recommended), you don't have to specify the full path.
+Use the option "Store the return code into a variable" to tell Custom Update Engine to return this code at the end. If the installation of the MSI is successfull, the update will be mark as successfull.
