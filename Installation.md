@@ -6,5 +6,5 @@ _Prerequisites_:
 * .Net framework 4 or greater must be installed.
 * Credential used to run WPP must be part of the "Wsus Administrators" group of the Wsus Server
 
-_Download_:
-Get the latest release on GitHub : ![Download image](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/Download_32x32.png) [Download](https://github.com/DCourtel/Wsus_Package_Publisher/releases)
+_Download_:   
+Get the latest release on GitHub : [![Download image](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/Download_32x32.png)](https://github.com/DCourtel/Wsus_Package_Publisher/releases)
