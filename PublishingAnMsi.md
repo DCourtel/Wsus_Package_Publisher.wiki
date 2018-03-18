@@ -1,4 +1,4 @@
-### Publishing a MSI/MSP file
+### _Publishing a MSI/MSP file_
 
 Publishing a MSI/MSP file is the same process than an EXE file except for two points : 
 * You need to provide a MSI or MSP file :-)
