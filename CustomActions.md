@@ -51,3 +51,12 @@ You have an option to kill the process if it take more than 'x' minutes.
 
 In the upper textbox put the name of the MSI file. If the file is provided with the update as an additionnal file (recommended), you don't have to specify the full path.
 Use the option "Store the return code into a variable" to tell Custom Update Engine to return this code at the end. If the installation of the MSI is successfull, the update will be mark as successfull.
+
+***
+### Files Actions :   
+This group of actions allows you to :   
+* Create a text file
+* Delete a file
+* Rename a file
+* Copy a file
+
