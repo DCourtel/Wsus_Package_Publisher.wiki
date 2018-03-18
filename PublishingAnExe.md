@@ -33,6 +33,12 @@ Once you have set you rules, click "Next".
 
 * The "Installable Rules" window allow you to set rules that will be evaluated by clients computers to determine if the package **is Installable**.   
 
+![Installable Rules](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/PublishingEXE_InstallableRules.png)   
+
+* Choose rule from the dropdown list. These rules will be evaluted by client computers to determine if the package is **installable**.   
+
+Same principe and caution than "Installed Rules" apply here.
+
 
 
 [Publishing a MSI file](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnMsi)   
