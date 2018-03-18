@@ -1,1 +1,10 @@
 ### _How to install Wsus Package Publisher (WPP)_
+
+_Prerequisites_: 
+* You need a working Wsus infrastructure on Windows Server 2012, 2012R2 or 2016 (2008 and 2008R2 should be ok as well).
+* Wsus must be at release 3.0 SP2 or greater.
+* .Net framework 4 or greater must be installed.
+* Credential used to run WPP must be part of the "Wsus Administrators" group of the Wsus Server
+
+_Download_:
+Get the latest release on GitHub : 
