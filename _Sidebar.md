@@ -1,1 +1,1 @@
-* [How to install Wsus Package Publisher](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/Installation)
+* [How to install WPP](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/Installation)
