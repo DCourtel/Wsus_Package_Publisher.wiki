@@ -22,3 +22,4 @@ This group of actions allows you to :
 * Uninstall a MSI product by his Name
 * Install a MSI product
 
+![UninstallMsiByGuid_Icon](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/CustomActions_UninstallMSIByGuid_Icon.png)**Uninstall Msi By Guid**   
