@@ -1,4 +1,4 @@
-### Creating the code-signing certificate
+### _Creating the code-signing certificate_
 
 Every updates published in Wsus will be signed by the server. Hence, you need to provide a code-signing certificate.
 * If you don't have a Root Certificate authority, WPP can generate a self-signed certificate.   
