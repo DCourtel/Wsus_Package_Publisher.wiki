@@ -1,7 +1,7 @@
-### Publishing a MSI/MSP file
+### _Publishing a MSI/MSP file_
 
 Publishing a MSI/MSP file is the same process than an EXE file except for two points : 
-* You need to provide a MSI or MSP file :-)
+* You need to provide a MSI or MSP file :wink:
 * When your are on the General Info page, the "Return Codes" grid is deactivated because MSI and MSP file have their own predefined codes.   
 
 ![Publishing MSI](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/PublishingMSI_GeneralInfo.png)

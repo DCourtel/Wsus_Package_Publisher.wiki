@@ -1,4 +1,4 @@
-### Publishing an EXE file
+### _Publishing an EXE file_
 
 You can publish three types of file in Wsus : EXE, MSI and MSP
 
