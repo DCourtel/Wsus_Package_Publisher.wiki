@@ -9,3 +9,5 @@ A custom update must return a "return code" at the end. The return code can be s
 By default, the custom update will return 0, which generally means "Successfully installed". But you should set the custom update to return the result of an action, especially if your custom update install a MSI or MSP file. To do that, simply select the option "Store the return code into a variable" when setting the "Install MSI file" action. And choose "Content of the variable" at the bottom left of the main window.   
 
 ![Return Code as Variable](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/CustomUpdate_Variable.png)
+
+[Custom Actions](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/CustomActions)
