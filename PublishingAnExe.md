@@ -18,6 +18,21 @@ Go to "Updates" -> "Create an Update…" or press **CTRL+U**
 
 * The "Installed Rules" window allow you to set rules that will be evaluated by clients computers to determine if the package **is already installed**.   
 
+![Installed Rules](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/PublishingEXE_InstalledRules.png)   
+
+* Choose rule from the dropdown list. These rules will be evaluted by client computers to determine if the package is already installed. You can group these rules by "And" or "Or" logical operators.
+* The most used rules are : 
+    * Msi Product Installed (check for the presence of an MSI code on the computer)
+    * Processor Architecture (bitness of Windows installation)
+    * Windows Version (Windows 7, 8, 8.1, 10, Server 2008R2, Server 2012R2…)
+    * Windows Language (French, English, German…)
+
+**Installed Rules must be choose precisely**. With wrong rules, packages can be installed on wrong computers and/or not installed on computers that need this package.
+
+Once you have set you rules, click "Next".   
+
+* The "Installable Rules" window allow you to set rules that will be evaluated by clients computers to determine if the package **is Installable**.   
+
 
 
 [Publishing a MSI file](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnMsi)   
