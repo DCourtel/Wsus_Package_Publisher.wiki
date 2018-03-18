@@ -33,7 +33,9 @@ In the upper textbox put the MSI Guid(s) you want to uninstall (use ';' to separ
 In the lower textbox put the MSI Guid(s) that match the pattern in the upper textbox but you don't want to be uninstalled.   
 You have an option to kill the process if it take more than 'x' minutes.
 
-**Uninstall Msi By Name**
+![UninstallByName](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/CustomActions_UninstallMSIByName_Icon.png)**Uninstall Msi By Name**   
+
+![UninstallByName](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/CustomActions_UninstallMSIByName.png)
 
 In the upper textbox put the name of the product you want to uninstall. You can use joker characters :   
 * % to replace multiple characters
