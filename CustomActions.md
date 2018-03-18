@@ -1,6 +1,6 @@
 ### _Custom Actions_
 
-An Custom Update is made of Custom Actions. These can be group by categories :   
+A Custom Update is made of Custom Actions. These can be group by categories :   
 * MSI
 * Files
 * Folders
