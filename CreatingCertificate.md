@@ -43,6 +43,4 @@ You should see the certificate in the "Trusted Roots Certification Authorities" 
 In the GPO you use to set your computers, set the option “Allow signed content from intranet Microsoft update service location” to "enable".
 
 
-[Publishing an EXE File](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnExe)   
-[Publishing a MSI file](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnMsi)   
-[Publishing a MSP file](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnMsp)   
+[Publishing an EXE File](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnExe)  
