@@ -7,9 +7,9 @@ Select an update, choose the "Status" tab and choose a computer group to see sta
 ![Update Status](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/Approve_Report.png)   
 
 * The status column can show :   
-    * Installed : The update is installed
-    * Not Installed : The update is not installed and required by this computer
-    * Not Applicable : The update is not installed and no required by this computer    
+    * **Installed** : The update is installed
+    * **Not Installed** : The update is not installed and required by this computer
+    * **Not Applicable** : The update is not installed and no required by this computer    
 
 There is no other status in Wsus. "Uninstalled" is not a status. It is either, "Not Installed" or "Not Applicable".
 
