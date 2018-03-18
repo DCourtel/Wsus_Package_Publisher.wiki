@@ -14,3 +14,8 @@ Select an update, choose the "Status" tab and choose a computer group to see sta
 There is no other status in Wsus. "Uninstalled" is not a status. It is either, "Not Installed" or "Not Applicable".
 
 To approve an update, right-click on it and choose "Approve…".
+
+![Approval Window](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/Approve_ApprovalWindow.png)   
+
+Select computer groups and choose approval then click "Ok".
+Good practices is to approve an update in Test group first to see how computers behaves after installing the update.
