@@ -44,7 +44,10 @@ In the upper textbox put the name of the product you want to uninstall. You can 
 In the lower textbox put the MSI name that match the pattern in the upper textbox but you don't want to be uninstalled.
 You have an option to kill the process if it take more than 'x' minutes.
 
-**Intall Msi File**
+![InstallMsi](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/customActions_InstallMsiByName_icon.png)**Intall Msi File**   
+
+![InstallMsi](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/customActions_InstallMsiByName_.png)   
+
 
 In the upper textbox put the name of the MSI file. If the file is provided with the update as an additionnal file (recommended), you don't have to specify the full path.
 Use the option "Store the return code into a variable" to tell Custom Update Engine to return this code at the end. If the installation of the MSI is successfull, the update will be mark as successfull.
