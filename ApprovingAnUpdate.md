@@ -4,7 +4,7 @@ Once your package is published in Wsus, clients computers will see it and evalua
 
 Select an update, choose the "Status" tab and choose a computer group to see status of computer for this update :   
 
-![Update Status](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/Approve_Report.png)   
+![Update Status](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/Approve/Approve_Report.png)   
 
 * The status column can show :   
     * **Installed** : The update is installed
@@ -15,7 +15,7 @@ There is no other status in Wsus. "Uninstalled" is not a status. It is either, "
 
 To approve an update, right-click on it and choose "Approve…".
 
-![Approval Window](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/Approve_ApprovalWindow.png)   
+![Approval Window](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/Approve/Approve_ApprovalWindow.png)   
 
 Select computer groups and choose approval then click "Ok".
 Good practices is to approve an update in Test group first to see how computers behaves after installing the update.
