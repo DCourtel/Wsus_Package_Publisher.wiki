@@ -1,5 +1,5 @@
 * [How to install WPP](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/Installation)
-* [Setting Options](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/SettingOptions)
+* [Setting Options](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/Setting)
 * [Connecting to Wsus](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/ConnectingToWsus)
 * [Publishing an EXE](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnExe)
 * [Publishing an MSI](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnMsi)
