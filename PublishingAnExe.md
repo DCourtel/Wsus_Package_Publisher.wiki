@@ -41,4 +41,4 @@ Same principe and caution than "Installed Rules" apply here.
 
 Then click "Next" and "Publish".
 
-[Publishing a MSI file](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnMsi) 
+[Publishing a MSI/MSP file](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnMsi) 
