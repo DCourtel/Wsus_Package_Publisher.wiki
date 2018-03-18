@@ -7,7 +7,7 @@
    * Credential used to run WPP must be part of the "Wsus Administrators" group of the Wsus Server
 
 2. _Download_:   
-Get the latest release on GitHub : [![Download image](https://github.com/DCourtel/Wsus_Package_Publisher/tree/master/wiki/images/Install/Download_32x32.png)](https://github.com/DCourtel/Wsus_Package_Publisher/releases)
+Get the latest release on GitHub : [![Download image](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/Install/Download_32x32.png)](https://github.com/DCourtel/Wsus_Package_Publisher/releases)
 
 3. _Unzip Files_:  
 Uncompress the archive into a folder of your choise.
