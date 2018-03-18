@@ -37,7 +37,10 @@ The Certificate of the issuer (the same than above if you are using a self-signe
 Look in "Local Computer" Stores.
 You should see the certificate in the "Trusted Roots Certification Authorities" and in the "Trusted Publishers".   
 
-![Verifying Cert on Clients](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/CreateCertificate_VerifyingClient.png)
+![Verifying Cert on Clients](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/docs/images/CreateCertificate_VerifyingClient.png)   
+
+**Tell Computers to install Locally Publish Updates** :   
+In the GPO you use to set your computers, set the option “Allow signed content from intranet Microsoft update service location” to "enable".
 
 
 [Publishing an EXE File](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/PublishingAnExe)   
