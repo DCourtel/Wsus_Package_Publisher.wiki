@@ -14,3 +14,6 @@ Uncompress the archive into a folder of your choise.
 
 4. _Launch WPP_ :   
 Run "Wsus Package Publisher.exe"
+
+
+[Setting Options](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/Settings)
