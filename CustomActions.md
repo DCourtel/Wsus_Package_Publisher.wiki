@@ -45,9 +45,9 @@ In the lower textbox put the MSI name that match the pattern in the upper textbo
 You have an option to kill the process if it take more than 'x' minutes.
 
 ![InstallMsi]
-(https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/CustomActions/customActions_InstallMsiByName_icon.png)**Intall Msi File**   
+(https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/CustomActions/CustomActions_InstallMsiByName_icon.png)**Intall Msi File**   
 
-![InstallMsi](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/CustomActions/customActions_InstallMsiByName.png)   
+![InstallMsi](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/CustomActions/CustomActions_InstallMsiByName.png)   
 
 
 In the upper textbox put the name of the MSI file. If the file is provided with the update as an additionnal file (recommended), you don't have to specify the full path.
