@@ -19,3 +19,5 @@ To approve an update, right-click on it and choose "Approve…".
 
 Select computer groups and choose approval then click "Ok".
 Good practices is to approve an update in Test group first to see how computers behaves after installing the update.
+
+[Custom Updates](https://github.com/DCourtel/Wsus_Package_Publisher/wiki/CustomUpdates)
