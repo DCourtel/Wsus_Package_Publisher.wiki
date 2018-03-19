@@ -1,4 +1,4 @@
-![WPP Logo](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/Images/Logo_WPP.png)
+![WPP Logo](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/Home/Logo_WPP.png)
 # Welcome to the Wsus Package Publisher wiki!
 
 Wsus Package Publisher allows you to publish your own updates as MSI, MSP or EXE files. Hence, you can deploy applications like Adobe Reader, Java, Flash Player or Symantec Endpoint Protection and update them.
