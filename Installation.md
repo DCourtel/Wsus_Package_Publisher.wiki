@@ -10,7 +10,7 @@
 Get the latest release on GitHub : [![Download image](https://github.com/DCourtel/Wsus_Package_Publisher/blob/master/wiki/images/Install/Download_32x32.png)](https://github.com/DCourtel/Wsus_Package_Publisher/releases)
 
 3. _Unzip Files_:  
-Uncompress the archive into a folder of your choise.
+Uncompress the archive into a folder of your choice.
 
 4. _Launch WPP_ :   
 Run "Wsus Package Publisher.exe"
